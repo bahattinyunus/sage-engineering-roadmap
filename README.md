@@ -1,8 +1,5 @@
 # 🔬 Anatomy of SAGE Engineering: Sistem Mimarisi ve Geleceğin Vizyonu
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![Anatomy of SAGE Engineering Banner](assets/banner.png)
 
 <p align="center">
